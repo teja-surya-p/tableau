@@ -1,0 +1,6 @@
+entity_id,entity_type,metric_value,severity,status,owner,last_updated
+A101,Dataset,92,Low,Healthy,alice,2026-01-05
+A102,Dataset,68,Medium,Warning,bob,2026-01-05
+A103,Dataset,45,High,Critical,charlie,2026-01-05
+A104,Dataset,80,Low,Healthy,alice,2026-01-05
+A105,Dataset,55,High,Critical,bob,2026-01-05
